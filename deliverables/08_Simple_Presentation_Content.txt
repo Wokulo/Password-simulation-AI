@@ -1,0 +1,59 @@
+Title: AI-Driven Simulation Framework for Evaluating Password Strength
+
+Slide 1: Title
+- AI-Driven Simulation Framework for Evaluating Password Strength
+- Tobby Vincent Otieno, Willis Otieno
+- JOOUST | School of Informatics and Innovative Systems
+
+Slide 2: Background
+- Passwords are still widely used
+- Weak passwords remain common
+- Current meters often use static rules only
+
+Slide 3: Problem
+- Rule-based strength meters can be misleading
+- Some "strong" passwords are still easy to crack
+- Need realistic risk evaluation
+
+Slide 4: Objectives
+- Build password dataset
+- Extract key features
+- Classify strength (weak/medium/strong)
+- Simulate brute-force, dictionary, hybrid attacks
+
+Slide 5: Methodology
+- Experimental and simulation-based approach
+- Agile development
+- Data prep -> features -> model -> simulation -> testing
+
+Slide 6: System Flow
+- User enters password
+- Feature extraction
+- AI strength prediction
+- Attack simulation
+- Risk report to user
+
+Slide 7: Implementation
+- Python + Flask
+- Feature extractor module
+- Classifier module
+- Attack simulator module
+- Web interface
+
+Slide 8: Results (Prototype)
+- End-to-end system working
+- Produces strength class and risk level
+- Gives estimated crack-time bucket
+
+Slide 9: Benefits and Limitations
+Benefits:
+- Better practical feedback
+- Supports stronger password habits
+Limitations:
+- Prototype dataset is small
+- Needs larger benchmark testing
+
+Slide 10: Conclusion and Next Steps
+- AI + simulation improves password evaluation realism
+- Next: larger dataset, advanced models, real-world integration
+- Thank you

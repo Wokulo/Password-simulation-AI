@@ -1,0 +1,56 @@
+# Standard Academic Formatting Package
+
+## 1) Document Setup (Microsoft Word)
+1. Font: Times New Roman
+2. Font size: 12 pt
+3. Line spacing: 1.5
+4. Alignment: Justified (body text)
+5. Margins: 1 inch (2.54 cm) on all sides
+6. Paragraph spacing: Before 0 pt, After 6 pt
+7. First-line indent: 0.5 inch for body paragraphs
+
+## 2) Page Numbering
+1. Preliminary pages (Declaration, Approval, Abstract, TOC): Roman numerals (i, ii, iii...)
+2. Main chapters start at Arabic numerals (1, 2, 3...)
+3. Place page numbers in Footer, centered or right (follow departmental preference)
+
+## 3) Heading Styles
+1. Chapter titles: Heading 1, bold, uppercase, centered
+2. Section titles (e.g., 1.1): Heading 2, bold, left
+3. Subsections (e.g., 1.1.1): Heading 3, bold, left
+4. Keep numbering consistent using Multilevel List linked to heading styles
+
+## 4) Chapter Order
+1. Title Page
+2. Declaration
+3. Approval
+4. Abstract
+5. Table of Contents
+6. List of Figures (if any)
+7. List of Tables (if any)
+8. Chapter One to Chapter Nine
+9. References
+10. Appendices
+
+## 5) Table of Contents
+1. Apply Heading styles first
+2. Word: References -> Table of Contents -> Automatic Table
+3. Update TOC before submission (Update entire table)
+
+## 6) Figures and Tables
+1. Number as Figure 1.1, Figure 1.2... per chapter
+2. Number as Table 1.1, Table 1.2... per chapter
+3. Figure caption below figure; table caption above table
+4. Reference every figure/table in the body text
+
+## 7) In-Text Citations and References
+1. Use one citation style consistently (APA/IEEE/Harvard per department)
+2. Every in-text citation must appear in references
+3. Every reference entry should be complete (author, year, title, source)
+
+## 8) Final Quality Check
+1. Spell check and grammar check
+2. Consistent tense and academic tone
+3. Consistent numbering for headings, figures, and tables
+4. No placeholder text left
+5. Export to PDF and verify layout before printing/submission

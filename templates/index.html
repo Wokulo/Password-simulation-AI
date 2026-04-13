@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIIS Password Strength Evaluator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>AI Password Strength Evaluator</h1>
+    <p class="lead">Machine learning + attack simulation</p>
+
+    {% if not model_ready %}
+      <div class="alert">Model not found. Train first with <code>python scripts/train_model.py</code>.</div>
+    {% endif %}
+
+    <form method="post">
+      <label for="password">Enter Password</label>
+      <input id="password" name="password" type="text" value="{{ password }}" required>
+      <button type="submit">Evaluate</button>
+    </form>
+
+    {% if result %}
+      <section class="card">
+        <h2>Evaluation Result</h2>
+        <p><strong>Predicted Strength:</strong> {{ result.strength_label }}</p>
+        <p><strong>Risk Level:</strong> {{ result.risk_level }}</p>
+        <p><strong>Estimated Crack Time:</strong> {{ result.crack_time_bucket }}</p>
+        <p><strong>Dictionary Match:</strong> {{ result.dictionary_match }}</p>
+        <p><strong>Hybrid Match:</strong> {{ result.hybrid_match }}</p>
+        <p><strong>Brute-force Attempts:</strong> {{ result.bruteforce_attempts }}</p>
+
+        <h3>Class Probabilities</h3>
+        <ul>
+          {% for label, score in result.probabilities.items() %}
+            <li>{{ label }}: {{ "%.3f"|format(score) }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  </main>
+</body>
+</html>
